@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom wellness color palette */
+:root {
+  --wellness-trust: #2563eb;
+  --wellness-energy: #f59e0b;
+  --wellness-calm: #06b6d4;
+  --wellness-warmth: #ef4444;
+  --wellness-growth: #10b981;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.btn-primary {
+  background: linear-gradient(to right, var(--wellness-trust), #3b82f6);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+}
+
+.btn-secondary {
+  background: linear-gradient(to right, var(--wellness-energy), #f97316);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+}
+
+.avatar-container {
+  position: relative;
+  width: 12rem;
+  height: 12rem;
+  margin: 0 auto 1.5rem;
+}
+
+.mood-indicator {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.chat-message-user {
+  background: var(--wellness-trust);
+  color: white;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+  padding: 1rem;
+  max-width: 75%;
+  margin-left: auto;
+  animation: slideUp 0.3s ease;
+}
+
+.chat-message-ai {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1f2937;
+  border-radius: 1rem 1rem 1rem 0.25rem;
+  padding: 1rem;
+  max-width: 75%;
+  margin-right: auto;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
